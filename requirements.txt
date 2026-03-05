@@ -1,0 +1,14 @@
+transformers>=4.39
+huggingface-hub>0.25
+accelerate
+requests
+
+numpy<2
+opencv-python
+Pillow
+
+timm
+scipy
+scikit-image
+kornia
+einops
